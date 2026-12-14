@@ -27,3 +27,26 @@ Open `index.html` in your browser. No install or build step needed.
 - [ ] Add an "About me" photo
 - [ ] Add a new page and link to it
 - [ ] Try making a change on a branch
+
+## Bootstrapping GIT
+
+Where things stand at the beginning: A folder isn't a Git repository yet, so you're starting from scratch. 
+
+Your machine is ready: If Git is installed, and your name and email are set, and the GitHub CLI is logged in, you should be good
+
+Your first steps, which you can type yourself in the VS Code terminal:
+
+```zsh
+git init
+git status            # see the untracked files
+git add .
+git commit -m "Initial commit: practice site"
+git log --oneline
+```
+To get the code onto GitHub, make an empty repo on github.com (no README, since you already have one). Then run:
+
+```zsh
+git branch -M main
+git remote add origin https://github.com/[your-git-account]/[repo-name].git
+git push -u origin main
+```
