@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Git Practice Site</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>My Git Practice Site</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#progress">Progress</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p>This is a small practice site for learning Git and GitHub on Scrimba.
+         Each change I make here is a chance to practice a commit.</p>
+    </section>
+
+    <section id="progress" class="card">
+      <h2>Course Progress</h2>
+      <ul id="lesson-list">
+        <li>Install and configure Git</li>
+        <li>Create a repository</li>
+        <li>Make my first commit</li>
+        <li>Push to GitHub</li>
+      </ul>
+      <p class="hint">Click a lesson to mark it done.</p>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <button id="greet-btn">Say hello</button>
+      <p id="greet-output"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> My Git Practice Site</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
