@@ -28,11 +28,16 @@ Open `index.html` in your browser. No install or build step needed.
 - [ ] Add a new page and link to it
 - [ ] Try making a change on a branch
 
+## Checking Git and GitHub Status
+
+```zsh
+git --version; git config --global user.name; git config --global user.email >/dev/null && echo "email set"; gh --version 2>/dev/null | head -1; gh auth status 2>&1 | head -3
+```
 ## Bootstrapping GIT
 
 Where things stand at the beginning: A folder isn't a Git repository yet, so you're starting from scratch. 
 
-Your machine is ready: If Git is installed, and your name and email are set, and the GitHub CLI is logged in, you should be good
+Your machine is ready: If Git is installed (Checking GIT and GitHub Status), and your name and email are set, and the GitHub CLI is logged in, you should be good
 
 Your first steps, which you can type yourself in the VS Code terminal:
 
