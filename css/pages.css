@@ -1,0 +1,6 @@
+/* Styles shared by the extra pages */
+.card a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #1e3a8a;
+}
