@@ -108,3 +108,9 @@ button:hover {
   color: #6b7280;
   font-size: 0.875rem;
 }
+
+/* ---------- Dark mode (used by js/theme.js) ---------- */
+body.dark {
+  background: #111827;
+  color: #f9fafb;
+}
