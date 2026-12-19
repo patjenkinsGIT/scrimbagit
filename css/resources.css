@@ -1,0 +1,5 @@
+/* Styles for the Resources page */
+.resource-list li {
+  padding: 0.25rem 0;
+  border-bottom: 1px solid #e5e7eb;
+}
