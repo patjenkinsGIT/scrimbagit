@@ -1,9 +1,32 @@
-# macOS system files
+# ---------- Operating system files ----------
+# macOS
 .DS_Store
+# Windows
+Thumbs.db
+desktop.ini
 
-# Editor folders
+# ---------- Editors ----------
 .vscode/
 .idea/
+*.swp
 
-# Logs
+# ---------- Secrets (never commit these) ----------
+.env
+.env.*
+!.env.example
+
+# ---------- Logs ----------
 *.log
+
+# ---------- Node / JavaScript ----------
+node_modules/
+
+# ---------- Python ----------
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---------- Build output ----------
+dist/
+build/
